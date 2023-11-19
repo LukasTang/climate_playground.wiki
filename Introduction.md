@@ -6,4 +6,6 @@ As a first project, I want to analyse Europe-Wide precipitation data, this can b
 
 # Data Sources
 
+One data source that seems to cover topography is described in [this article ](https://towardsdatascience.com/creating-beautiful-topography-maps-with-python-efced5507aa3). The author refers to [this source for topographic information](https://topotools.cr.usgs.gov/GMTED_viewer/gmted2010_fgdc_metadata.html). To be continued
+
 # Software and Libraries
